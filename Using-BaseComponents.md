@@ -32,6 +32,7 @@ public class BaseComponentPrompt extends MessagePrompt implements RicherPrompt {
     protected Prompt getNextPrompt(ConversationContext context) {
         return END_OF_CONVERSATION;
     }
+}
 ```
 
 Creating and initiating the conversation.
